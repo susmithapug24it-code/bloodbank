@@ -1,0 +1,610 @@
+/* =========================================
+   BLOOD BANK DASHBOARD
+========================================= */
+
+.dashboard-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #f7f8fc;
+  color: #222;
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.dashboard-hero {
+  width: 100%;
+  min-height: 430px;
+
+  background:
+    linear-gradient(
+      rgba(120, 0, 0, 0.78),
+      rgba(190, 20, 20, 0.82)
+    );
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+  overflow: hidden;
+}
+
+.dashboard-hero::before {
+  content: "🩸";
+  position: absolute;
+
+  font-size: 320px;
+  opacity: 0.08;
+
+  right: 5%;
+  top: 20px;
+}
+
+.dashboard-hero::after {
+  content: "🩸";
+  position: absolute;
+
+  font-size: 220px;
+  opacity: 0.06;
+
+  left: 5%;
+  bottom: -40px;
+}
+
+.hero-overlay {
+  width: 100%;
+  padding: 70px 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-content {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+  color: white;
+}
+
+.hero-blood-icon {
+  font-size: 55px;
+  margin-bottom: 15px;
+}
+
+.hero-content h1 {
+  font-size: 52px;
+  font-weight: 800;
+  margin: 0 0 18px;
+  line-height: 1.15;
+}
+
+.hero-content p {
+  font-size: 20px;
+  line-height: 1.7;
+  margin: 0 0 32px;
+  opacity: 0.95;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+.donate-button,
+.find-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 170px;
+  padding: 14px 24px;
+
+  border-radius: 8px;
+
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 700;
+
+  transition: all 0.25s ease;
+}
+
+.donate-button {
+  background: white;
+  color: #b71c1c;
+}
+
+.donate-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.find-button {
+  color: white;
+  border: 2px solid white;
+  background: transparent;
+}
+
+.find-button:hover {
+  background: white;
+  color: #b71c1c;
+}
+
+
+/* =========================================
+   STATISTICS
+========================================= */
+
+.statistics-section {
+  width: 100%;
+  margin-top: -55px;
+  position: relative;
+  z-index: 5;
+}
+
+.statistics-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.stat-card {
+  background: white;
+
+  min-height: 180px;
+
+  padding: 28px 20px;
+
+  border-radius: 14px;
+
+  text-align: center;
+
+  box-shadow:
+    0 8px 30px rgba(0, 0, 0, 0.10);
+
+  border: 1px solid #eeeeee;
+
+  transition: all 0.25s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-7px);
+
+  box-shadow:
+    0 15px 35px rgba(0, 0, 0, 0.14);
+}
+
+.stat-icon {
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+.stat-number {
+  color: #b71c1c;
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.stat-title {
+  color: #666;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-heading h2 {
+  margin: 0 0 10px;
+
+  font-size: 34px;
+  color: #222;
+}
+
+.section-heading p {
+  margin: 0;
+
+  color: #777;
+  font-size: 16px;
+}
+
+
+/* =========================================
+   BLOOD GROUPS
+========================================= */
+
+.blood-section {
+  width: 90%;
+  max-width: 1200px;
+
+  margin: 80px auto 70px;
+}
+
+.blood-grid {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 22px;
+}
+
+.blood-card {
+  background: white;
+
+  padding: 30px 20px;
+
+  border-radius: 14px;
+
+  text-align: center;
+
+  border: 1px solid #eeeeee;
+
+  box-shadow:
+    0 5px 20px rgba(0, 0, 0, 0.07);
+
+  transition: all 0.25s ease;
+}
+
+.blood-card:hover {
+  transform: translateY(-6px);
+
+  border-color: #e57373;
+
+  box-shadow:
+    0 12px 28px rgba(183, 28, 28, 0.14);
+}
+
+.blood-drop {
+  font-size: 42px;
+  margin-bottom: 12px;
+}
+
+.blood-card h3 {
+  margin: 0 0 10px;
+
+  font-size: 30px;
+
+  color: #b71c1c;
+}
+
+.blood-units {
+  margin: 0 0 14px;
+
+  font-size: 16px;
+
+  color: #555;
+
+  font-weight: 600;
+}
+
+.available-badge {
+  display: inline-block;
+
+  padding: 6px 12px;
+
+  border-radius: 20px;
+
+  background: #e8f5e9;
+
+  color: #2e7d32;
+
+  font-size: 13px;
+
+  font-weight: 600;
+}
+
+
+/* =========================================
+   EMERGENCY
+========================================= */
+
+.emergency-section {
+  width: 90%;
+  max-width: 1150px;
+
+  margin: 0 auto 75px;
+
+  padding: 30px 35px;
+
+  background: #fff1f1;
+
+  border: 1px solid #ffd5d5;
+
+  border-left: 6px solid #c62828;
+
+  border-radius: 12px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 25px;
+}
+
+.emergency-content {
+  display: flex;
+
+  align-items: center;
+
+  gap: 18px;
+}
+
+.emergency-icon {
+  font-size: 42px;
+}
+
+.emergency-content h2 {
+  margin: 0 0 8px;
+
+  color: #b71c1c;
+
+  font-size: 25px;
+}
+
+.emergency-content p {
+  margin: 0;
+
+  color: #666;
+
+  font-size: 15px;
+}
+
+.request-button {
+  display: inline-block;
+
+  background: #b71c1c;
+
+  color: white;
+
+  padding: 13px 22px;
+
+  border-radius: 7px;
+
+  text-decoration: none;
+
+  font-weight: 700;
+
+  white-space: nowrap;
+
+  transition: all 0.25s ease;
+}
+
+.request-button:hover {
+  background: #8e0000;
+
+  transform: translateY(-2px);
+}
+
+
+/* =========================================
+   HOW IT WORKS
+========================================= */
+
+.how-section {
+  width: 90%;
+  max-width: 1100px;
+
+  margin: 0 auto 75px;
+}
+
+.steps-container {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 25px;
+}
+
+.step-card {
+  background: white;
+
+  padding: 35px 25px;
+
+  text-align: center;
+
+  border-radius: 14px;
+
+  border: 1px solid #eeeeee;
+
+  box-shadow:
+    0 5px 20px rgba(0, 0, 0, 0.06);
+
+  position: relative;
+}
+
+.step-number {
+  width: 35px;
+  height: 35px;
+
+  border-radius: 50%;
+
+  background: #b71c1c;
+
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-weight: bold;
+
+  margin: 0 auto 15px;
+}
+
+.step-icon {
+  font-size: 42px;
+
+  margin-bottom: 15px;
+}
+
+.step-card h3 {
+  margin: 0 0 10px;
+
+  color: #333;
+
+  font-size: 21px;
+}
+
+.step-card p {
+  margin: 0;
+
+  color: #777;
+
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   FOOTER CTA
+========================================= */
+
+.dashboard-footer-cta {
+  width: 100%;
+
+  padding: 60px 20px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #8b0000,
+      #c62828
+    );
+
+  text-align: center;
+
+  color: white;
+}
+
+.dashboard-footer-cta h2 {
+  margin: 0 0 10px;
+
+  font-size: 34px;
+}
+
+.dashboard-footer-cta p {
+  margin: 0 0 25px;
+
+  font-size: 17px;
+}
+
+.dashboard-footer-cta a {
+  display: inline-block;
+
+  background: white;
+
+  color: #b71c1c;
+
+  padding: 13px 25px;
+
+  border-radius: 7px;
+
+  text-decoration: none;
+
+  font-weight: 700;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+  .statistics-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .blood-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-content h1 {
+    font-size: 42px;
+  }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+
+  .dashboard-hero {
+    min-height: 420px;
+  }
+
+  .hero-content h1 {
+    font-size: 34px;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .donate-button,
+  .find-button {
+    width: 220px;
+  }
+
+  .statistics-section {
+    margin-top: 30px;
+  }
+
+  .statistics-container {
+    grid-template-columns: 1fr;
+  }
+
+  .blood-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .blood-section {
+    margin-top: 60px;
+  }
+
+  .section-heading h2 {
+    font-size: 28px;
+  }
+
+  .emergency-section {
+    flex-direction: column;
+
+    text-align: center;
+
+    padding: 28px 20px;
+  }
+
+  .emergency-content {
+    flex-direction: column;
+  }
+
+  .steps-container {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-footer-cta h2 {
+    font-size: 28px;
+  }
+}
